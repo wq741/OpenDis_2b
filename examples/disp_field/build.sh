@@ -13,7 +13,8 @@ mkdir -p $BUILD_DIR
 cd $BUILD_DIR
 
 cmake $BASE/core/exadis \
-    -DCMAKE_BUILD_TYPE=Release
+    -DCMAKE_BUILD_TYPE=Release \
+    -DEXADIS_BUILD_TOOLS=ON
 
 make exadis_disp_field -j48
 
